@@ -1,0 +1,142 @@
+{
+  "name": "master-orchestration-notebook-sync-pipeline",
+  "type": "Microsoft.DataFactory/factories/pipelines",
+  "apiVersion": "2018-06-01",
+  "properties": {
+    "description": "Orchestrates Bronze, Silver, Gold, then warehouse sync via notebook activity for easier cross-tenant imports.",
+    "annotations": [
+      "portfolio",
+      "insurance-claims",
+      "orchestration",
+      "notebook-sync"
+    ],
+    "parameters": {
+      "run_id": {
+        "type": "String",
+        "defaultValue": ""
+      }
+    },
+    "variables": {
+      "effective_run_id": {
+        "type": "String"
+      }
+    },
+    "activities": [
+      {
+        "name": "init-run-id",
+        "type": "SetVariable",
+        "dependsOn": [],
+        "typeProperties": {
+          "variableName": "effective_run_id",
+          "value": {
+            "value": "@if(equals(pipeline().parameters.run_id, ''), pipeline().RunId, pipeline().parameters.run_id)",
+            "type": "Expression"
+          }
+        }
+      },
+      {
+        "name": "bronze-ingest",
+        "type": "ExecutePipeline",
+        "dependsOn": [
+          {
+            "activity": "init-run-id",
+            "dependencyConditions": [
+              "Succeeded"
+            ]
+          }
+        ],
+        "typeProperties": {
+          "pipeline": {
+            "referenceName": "bronze-ingest-pipeline",
+            "type": "PipelineReference"
+          },
+          "waitOnCompletion": true
+        }
+      },
+      {
+        "name": "silver-transform",
+        "type": "ExecutePipeline",
+        "dependsOn": [
+          {
+            "activity": "bronze-ingest",
+            "dependencyConditions": [
+              "Succeeded"
+            ]
+          }
+        ],
+        "typeProperties": {
+          "pipeline": {
+            "referenceName": "silver-transform-pipeline",
+            "type": "PipelineReference"
+          },
+          "waitOnCompletion": true
+        }
+      },
+      {
+        "name": "gold-aggregate",
+        "type": "ExecutePipeline",
+        "dependsOn": [
+          {
+            "activity": "silver-transform",
+            "dependencyConditions": [
+              "Succeeded"
+            ]
+          }
+        ],
+        "typeProperties": {
+          "pipeline": {
+            "referenceName": "gold-aggregate-pipeline",
+            "type": "PipelineReference"
+          },
+          "waitOnCompletion": true
+        }
+      },
+      {
+        "name": "warehouse-sync-notebook",
+        "type": "SynapseNotebook",
+        "dependsOn": [
+          {
+            "activity": "gold-aggregate",
+            "dependencyConditions": [
+              "Succeeded"
+            ]
+          }
+        ],
+        "policy": {
+          "timeout": "0.04:00:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30,
+          "secureOutput": false,
+          "secureInput": false
+        },
+        "typeProperties": {
+          "notebook": {
+            "referenceName": "04-warehouse-sync",
+            "type": "NotebookReference"
+          },
+          "baseParameters": {
+            "gold_source_table": {
+              "value": "gold_claims_daily_kpi",
+              "type": "Literal"
+            },
+            "warehouse_staging_table": {
+              "value": "wh_stage_claims_daily_kpi",
+              "type": "Literal"
+            },
+            "warehouse_target_table": {
+              "value": "fct_claims_daily_kpi",
+              "type": "Literal"
+            },
+            "apply_merge": {
+              "value": "false",
+              "type": "Literal"
+            }
+          }
+        }
+      }
+    ],
+    "folder": {
+      "name": "microsoft-fabric-lakehouse/orchestration"
+    }
+  }
+}

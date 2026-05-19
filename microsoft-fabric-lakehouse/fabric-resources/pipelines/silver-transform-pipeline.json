@@ -1,0 +1,39 @@
+{
+  "name": "silver-transform-pipeline",
+  "type": "Microsoft.DataFactory/factories/pipelines",
+  "apiVersion": "2018-06-01",
+  "properties": {
+    "description": "Runs Silver transformation notebook for insurance claims conformance.",
+    "annotations": [
+      "portfolio",
+      "insurance-claims",
+      "silver"
+    ],
+    "parameters": {},
+    "variables": {},
+    "activities": [
+      {
+        "name": "run-silver-notebook",
+        "type": "SynapseNotebook",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.12:00:00",
+          "retry": 1,
+          "retryIntervalInSeconds": 30,
+          "secureOutput": false,
+          "secureInput": false
+        },
+        "typeProperties": {
+          "notebook": {
+            "referenceName": "02-transform-silver",
+            "type": "NotebookReference"
+          },
+          "baseParameters": {}
+        }
+      }
+    ],
+    "folder": {
+      "name": "microsoft-fabric-lakehouse/silver"
+    }
+  }
+}
