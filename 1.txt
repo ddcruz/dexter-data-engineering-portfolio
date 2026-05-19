@@ -1,0 +1,16 @@
+•	Reverse-engineered and fully documented a complex Kafka/Debezium ingestion platform delivered with no documentation, enabling team self-sufficiency and reducing onboarding time by 70%.
+•	Rebuilt MSK streaming pipelines and operating models, improving reliability and eliminating single points of failure across 20+ ingestion sources.
+•	Designed and deployed Databricks ELT pipelines using Delta Live Tables, improving data freshness and reducing manual intervention by 40%.
+•	Implemented AWS infrastructure components (VPC, IAM, ECS/Fargate, S3) supporting scalable ingestion and processing workflows across multiple business domains.
+•	Implemented Unity Catalog–aligned governance patterns across Databricks workspaces, standardizing permissions, lineage, and data access controls to improve auditability and reduce cross‑workspace inconsistencies.
+•	Built and maintained Databricks CI/CD pipelines using Asset Bundles, enabling automated deployment of notebooks, workflows, and Delta Live Tables pipelines across dev, test, and prod environments.
+•	Established bundle‑based environment promotion workflows integrated with GitHub and Terraform, improving deployment reliability and reducing manual configuration drift.
+•	Designed catalog‑aware data lineage and ownership models to support secure, governed data sharing across business domains.
+•	Implemented Medallion Architecture using Delta Live Tables and Unity Catalog, enabling governed ingestion, standardized transformations, and secure data sharing across business units.
+•	Built automated ELT pipelines in Databricks to export curated Delta Lake datasets into Postgres (RDS) and SQL Server (RDS) for downstream analytics, reporting, and application consumption.
+•	Defined SLAs/SLOs for ingestion and ELT pipelines, implementing monitoring and alerting to ensure reliability and data freshness.
+•	Implemented DataOps practices using Terraform, CI/CD, and automated environment promotion workflows.
+•	Integrated external systems including CRMs, REST APIs, and databases into the Lakehouse
+•	Partnered with directors and architects to define long-term data platform strategy, modernization roadmap, and operational best practices.
+•	Authored Databricks aligned architectural patterns and reusable solution templates in Confluence, improving delivery consistency and accelerating adoption of Lakehouse best practices
+•	Authored detailed Confluence documentation and operational runbooks, improving platform transparency and reducing support escalations through clearer troubleshooting and governance workflows.
