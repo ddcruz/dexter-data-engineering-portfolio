@@ -1,0 +1,34 @@
+{
+  "court": "N.Y. Supreme Court",
+  "case_number": "6:22-cv-00031",
+  "case_title": "Alex Doe v. Hooli Corp",
+  "filing_date": "2022-07-01",
+  "status": "Closed",
+  "parties": [
+    {
+      "name": "Alex Doe",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Hooli Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2022-07-01",
+      "description": "Complaint filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2022-07-15",
+      "description": "Scheduling order entered",
+      "document_number": "2"
+    },
+    {
+      "date": "2022-07-09",
+      "description": "Summons issued",
+      "document_number": "3"
+    }
+  ]
+}

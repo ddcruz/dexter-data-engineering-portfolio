@@ -1,0 +1,29 @@
+{
+  "court": "S.D.N.Y.",
+  "case_number": "7:20-cv-00001",
+  "case_title": "Alex Doe v. Initech Corp",
+  "filing_date": "2024-08-02",
+  "status": "Open",
+  "parties": [
+    {
+      "name": "Alex Doe",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Initech Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2024-08-02",
+      "description": "Summons issued",
+      "document_number": "1"
+    },
+    {
+      "date": "2024-08-05",
+      "description": "Complaint filed",
+      "document_number": "2"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "court": "N.Y. Supreme Court",
+  "case_number": "6:25-cv-00033",
+  "case_title": "Alex Doe v. Acme Corp",
+  "filing_date": "2024-10-23",
+  "status": "Stayed",
+  "parties": [
+    {
+      "name": "Alex Doe",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Acme Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2024-10-23",
+      "description": "Answer filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2024-10-26",
+      "description": "Motion hearing held",
+      "document_number": "2"
+    },
+    {
+      "date": "2024-11-02",
+      "description": "Complaint filed",
+      "document_number": "3"
+    },
+    {
+      "date": "2024-10-29",
+      "description": "Motion hearing held",
+      "document_number": "4"
+    }
+  ]
+}

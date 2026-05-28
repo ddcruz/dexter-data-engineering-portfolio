@@ -1,0 +1,34 @@
+{
+  "court": "N.Y. Supreme Court",
+  "case_number": "4:20-cv-00049",
+  "case_title": "Alex Patel v. Acme Corp",
+  "filing_date": "2025-05-12",
+  "status": "Closed",
+  "parties": [
+    {
+      "name": "Alex Patel",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Acme Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2025-05-12",
+      "description": "Complaint filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2025-05-27",
+      "description": "Answer filed",
+      "document_number": "2"
+    },
+    {
+      "date": "2025-06-01",
+      "description": "Scheduling order entered",
+      "document_number": "3"
+    }
+  ]
+}

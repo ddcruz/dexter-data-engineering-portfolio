@@ -1,0 +1,39 @@
+{
+  "court": "N.Y. Supreme Court",
+  "case_number": "3:25-cv-00037",
+  "case_title": "Alex Miller v. Hooli Corp",
+  "filing_date": "2022-09-15",
+  "status": "Open",
+  "parties": [
+    {
+      "name": "Alex Miller",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Hooli Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2022-09-15",
+      "description": "Motion hearing held",
+      "document_number": "1"
+    },
+    {
+      "date": "2022-09-25",
+      "description": "Answer filed",
+      "document_number": "2"
+    },
+    {
+      "date": "2022-10-01",
+      "description": "Scheduling order entered",
+      "document_number": "3"
+    },
+    {
+      "date": "2022-10-09",
+      "description": "Summons issued",
+      "document_number": "4"
+    }
+  ]
+}

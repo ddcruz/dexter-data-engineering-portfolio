@@ -1,0 +1,39 @@
+{
+  "court": "E.D.N.Y.",
+  "case_number": "6:26-cv-00011",
+  "case_title": "Alex Garcia v. Globex Corp",
+  "filing_date": "2025-01-18",
+  "status": "Closed",
+  "parties": [
+    {
+      "name": "Alex Garcia",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Globex Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2025-01-18",
+      "description": "Complaint filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2025-02-01",
+      "description": "Answer filed",
+      "document_number": "2"
+    },
+    {
+      "date": "2025-02-15",
+      "description": "Motion hearing held",
+      "document_number": "3"
+    },
+    {
+      "date": "2025-02-17",
+      "description": "Summons issued",
+      "document_number": "4"
+    }
+  ]
+}

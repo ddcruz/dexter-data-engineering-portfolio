@@ -1,0 +1,39 @@
+{
+  "court": "N.Y. Supreme Court",
+  "case_number": "2:23-cv-00038",
+  "case_title": "Alex Doe v. Globex Corp",
+  "filing_date": "2022-08-05",
+  "status": "Pending Settlement",
+  "parties": [
+    {
+      "name": "Alex Doe",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Globex Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2022-08-05",
+      "description": "Answer filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2022-08-09",
+      "description": "Summons issued",
+      "document_number": "2"
+    },
+    {
+      "date": "2022-08-11",
+      "description": "Complaint filed",
+      "document_number": "3"
+    },
+    {
+      "date": "2022-08-08",
+      "description": "Summons issued",
+      "document_number": "4"
+    }
+  ]
+}

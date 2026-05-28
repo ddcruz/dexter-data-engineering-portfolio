@@ -1,0 +1,44 @@
+{
+  "court": "N.Y. Supreme Court",
+  "case_number": "9:22-cv-00009",
+  "case_title": "Alex Doe v. Acme Corp",
+  "filing_date": "2021-10-11",
+  "status": "Open",
+  "parties": [
+    {
+      "name": "Alex Doe",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Acme Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2021-10-11",
+      "description": "Complaint filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2021-10-14",
+      "description": "Summons issued",
+      "document_number": "2"
+    },
+    {
+      "date": "2021-11-06",
+      "description": "Scheduling order entered",
+      "document_number": "3"
+    },
+    {
+      "date": "2021-11-10",
+      "description": "Complaint filed",
+      "document_number": "4"
+    },
+    {
+      "date": "2021-11-08",
+      "description": "Scheduling order entered",
+      "document_number": "5"
+    }
+  ]
+}

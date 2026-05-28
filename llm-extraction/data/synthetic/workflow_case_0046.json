@@ -1,0 +1,44 @@
+{
+  "court": "N.D. Cal.",
+  "case_number": "2:23-cv-00046",
+  "case_title": "Alex Miller v. Acme Corp",
+  "filing_date": "2021-10-05",
+  "status": "Open",
+  "parties": [
+    {
+      "name": "Alex Miller",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Acme Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2021-10-05",
+      "description": "Scheduling order entered",
+      "document_number": "1"
+    },
+    {
+      "date": "2021-10-11",
+      "description": "Summons issued",
+      "document_number": "2"
+    },
+    {
+      "date": "2021-10-21",
+      "description": "Answer filed",
+      "document_number": "3"
+    },
+    {
+      "date": "2021-10-23",
+      "description": "Scheduling order entered",
+      "document_number": "4"
+    },
+    {
+      "date": "2021-10-25",
+      "description": "Scheduling order entered",
+      "document_number": "5"
+    }
+  ]
+}

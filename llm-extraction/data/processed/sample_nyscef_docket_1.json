@@ -1,0 +1,29 @@
+{
+  "court": "N.Y. Supreme Court",
+  "case_number": "650123/2024",
+  "case_title": "Roe v. Globex LLC",
+  "filing_date": "2024-02-14",
+  "status": "Open",
+  "parties": [
+    {
+      "name": "Jamie Roe",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Globex LLC",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2024-02-14",
+      "description": "Summons and complaint filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2024-02-28",
+      "description": "Affidavit of service filed",
+      "document_number": "2"
+    }
+  ]
+}

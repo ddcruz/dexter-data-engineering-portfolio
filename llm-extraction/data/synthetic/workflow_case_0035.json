@@ -1,0 +1,44 @@
+{
+  "court": "N.D. Cal.",
+  "case_number": "7:25-cv-00035",
+  "case_title": "Alex Doe v. Initech Corp",
+  "filing_date": "2023-01-16",
+  "status": "Stayed",
+  "parties": [
+    {
+      "name": "Alex Doe",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Initech Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2023-01-16",
+      "description": "Answer filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2023-01-27",
+      "description": "Complaint filed",
+      "document_number": "2"
+    },
+    {
+      "date": "2023-02-09",
+      "description": "Answer filed",
+      "document_number": "3"
+    },
+    {
+      "date": "2023-02-12",
+      "description": "Answer filed",
+      "document_number": "4"
+    },
+    {
+      "date": "2023-03-01",
+      "description": "Scheduling order entered",
+      "document_number": "5"
+    }
+  ]
+}

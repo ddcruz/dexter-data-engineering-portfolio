@@ -1,0 +1,44 @@
+{
+  "court": "N.Y. Supreme Court",
+  "case_number": "6:25-cv-00044",
+  "case_title": "Alex Garcia v. Wayne Corp",
+  "filing_date": "2025-10-14",
+  "status": "Pending Settlement",
+  "parties": [
+    {
+      "name": "Alex Garcia",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Wayne Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2025-10-14",
+      "description": "Motion hearing held",
+      "document_number": "1"
+    },
+    {
+      "date": "2025-10-29",
+      "description": "Summons issued",
+      "document_number": "2"
+    },
+    {
+      "date": "2025-10-30",
+      "description": "Summons issued",
+      "document_number": "3"
+    },
+    {
+      "date": "2025-10-29",
+      "description": "Scheduling order entered",
+      "document_number": "4"
+    },
+    {
+      "date": "2025-11-15",
+      "description": "Complaint filed",
+      "document_number": "5"
+    }
+  ]
+}

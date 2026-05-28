@@ -1,0 +1,44 @@
+{
+  "court": "N.D. Cal.",
+  "case_number": "7:25-cv-00020",
+  "case_title": "Alex Nguyen v. Hooli Corp",
+  "filing_date": "2021-12-07",
+  "status": "Pending Settlement",
+  "parties": [
+    {
+      "name": "Alex Nguyen",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Hooli Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2021-12-07",
+      "description": "Scheduling order entered",
+      "document_number": "1"
+    },
+    {
+      "date": "2021-12-22",
+      "description": "Complaint filed",
+      "document_number": "2"
+    },
+    {
+      "date": "2021-12-13",
+      "description": "Scheduling order entered",
+      "document_number": "3"
+    },
+    {
+      "date": "2021-12-10",
+      "description": "Scheduling order entered",
+      "document_number": "4"
+    },
+    {
+      "date": "2021-12-27",
+      "description": "Scheduling order entered",
+      "document_number": "5"
+    }
+  ]
+}

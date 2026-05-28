@@ -1,0 +1,31 @@
+Reverse-engineered and fully documented a complex Kafka/Debezium/Confulent Schema Registry/SQL Server CDC ingestion platform delivered with little  documentation, enabling team self-sufficiency and reducing onboarding time by 70%.
+
+Rebuilt MSK streaming pipelines and operating models, implementing Python‑based monitoring and automated failover logic that eliminated single points of failure across 20+ ingestion sources.
+
+Designed and deployed Databricks ELT pipelines using Python and Delta Live Tables, improving data freshness and reducing manual intervention by 40%.
+
+Developed automation scripts in Terraform to provision and validate AWS infrastructure components (VPC, IAM, ECS/Fargate, S3), ensuring consistent, repeatable deployment patterns across ingestion and processing workflows.
+
+Implemented Unity Catalog–aligned governance patterns across Databricks workspaces, standardizing permissions, lineage, and data access controls to improve auditability and reduce cross‑workspace inconsistencies.
+
+Built and maintained Databricks CI/CD pipelines using Asset Bundles, enabling automated deployment of notebooks, workflows, and Delta Live Tables pipelines across dev, test, and prod environments.
+
+Established bundle‑based environment promotion workflows integrated with GitHub and Terraform, improving deployment reliability and reducing manual configuration drift.
+
+Designed catalog‑aware data lineage and ownership models to support secure, governed data sharing across business domains.
+
+Implemented Medallion Architecture using Delta Live Tables and Python / SQL based transformation logic, enabling governed ingestion, standardized Silver/Gold modeling, and secure data sharing across business units.
+
+Built automated ELT pipelines in Databricks using Python and PySpark to export curated Delta Lake datasets into Postgres (RDS) and SQL Server (RDS) for downstream analytics, reporting, and application consumption.
+
+•	Defined SLAs/SLOs for ingestion and ELT pipelines, implementing monitoring and alerting to ensure reliability and data freshness.
+
+Implemented DataOps practices using Terraform, CI/CD, and Python automation to streamline environment provisioning, testing, and deployment workflows.
+
+Integrated external systems — including CRMs, REST APIs, and databases — into the Lakehouse using Python connectors, schema validation utilities, and ingestion templates.
+
+Partnered with directors and architects to define long-term data platform strategy, modernization roadmap, and operational best practices.
+
+Authored Databricks‑aligned architectural patterns and reusable Python solution templates in Confluence, improving delivery consistency and accelerating adoption of Lakehouse best practices.
+
+Created detailed Confluence documentation and operational runbooks, including Python troubleshooting guides and governance workflows, improving platform transparency and reducing support escalations.

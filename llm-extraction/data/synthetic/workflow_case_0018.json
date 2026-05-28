@@ -1,0 +1,29 @@
+{
+  "court": "N.Y. Supreme Court",
+  "case_number": "3:22-cv-00018",
+  "case_title": "Alex Miller v. Globex Corp",
+  "filing_date": "2025-06-28",
+  "status": "Pending Settlement",
+  "parties": [
+    {
+      "name": "Alex Miller",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Globex Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2025-06-28",
+      "description": "Motion hearing held",
+      "document_number": "1"
+    },
+    {
+      "date": "2025-07-06",
+      "description": "Summons issued",
+      "document_number": "2"
+    }
+  ]
+}

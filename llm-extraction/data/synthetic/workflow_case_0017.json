@@ -1,0 +1,44 @@
+{
+  "court": "S.D.N.Y.",
+  "case_number": "7:25-cv-00017",
+  "case_title": "Alex Miller v. Acme Corp",
+  "filing_date": "2025-07-12",
+  "status": "Stayed",
+  "parties": [
+    {
+      "name": "Alex Miller",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Acme Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2025-07-12",
+      "description": "Scheduling order entered",
+      "document_number": "1"
+    },
+    {
+      "date": "2025-07-18",
+      "description": "Scheduling order entered",
+      "document_number": "2"
+    },
+    {
+      "date": "2025-07-26",
+      "description": "Scheduling order entered",
+      "document_number": "3"
+    },
+    {
+      "date": "2025-08-23",
+      "description": "Complaint filed",
+      "document_number": "4"
+    },
+    {
+      "date": "2025-08-25",
+      "description": "Complaint filed",
+      "document_number": "5"
+    }
+  ]
+}

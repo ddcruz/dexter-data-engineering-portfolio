@@ -1,0 +1,44 @@
+{
+  "court": "S.D.N.Y.",
+  "case_number": "6:22-cv-00043",
+  "case_title": "Alex Nguyen v. Acme Corp",
+  "filing_date": "2022-11-09",
+  "status": "Pending Settlement",
+  "parties": [
+    {
+      "name": "Alex Nguyen",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Acme Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2022-11-09",
+      "description": "Scheduling order entered",
+      "document_number": "1"
+    },
+    {
+      "date": "2022-11-16",
+      "description": "Motion hearing held",
+      "document_number": "2"
+    },
+    {
+      "date": "2022-12-03",
+      "description": "Complaint filed",
+      "document_number": "3"
+    },
+    {
+      "date": "2022-12-21",
+      "description": "Motion hearing held",
+      "document_number": "4"
+    },
+    {
+      "date": "2022-12-07",
+      "description": "Scheduling order entered",
+      "document_number": "5"
+    }
+  ]
+}
