@@ -1,0 +1,23 @@
+{
+  "timestamp_utc": "2026-05-28T12:42:33.655761Z",
+  "evaluated_files": 2,
+  "failure_count": 0,
+  "failures": [],
+  "metrics": {
+    "scalars": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "parties": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "events": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  }
+}

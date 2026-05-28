@@ -1,0 +1,29 @@
+{
+  "court": "S.D.N.Y.",
+  "case_number": "2:26-cv-00019",
+  "case_title": "Alex Nguyen v. Wayne Corp",
+  "filing_date": "2022-05-27",
+  "status": "Closed",
+  "parties": [
+    {
+      "name": "Alex Nguyen",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Wayne Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2022-05-27",
+      "description": "Complaint filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2022-06-07",
+      "description": "Motion hearing held",
+      "document_number": "2"
+    }
+  ]
+}

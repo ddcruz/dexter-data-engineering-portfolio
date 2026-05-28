@@ -1,0 +1,29 @@
+{
+  "court": "S.D.N.Y.",
+  "case_number": "1:24-cv-00456",
+  "case_title": "Doe v. Acme Corp",
+  "filing_date": "2024-01-03",
+  "status": "Open",
+  "parties": [
+    {
+      "name": "Alex Doe",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Acme Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2024-01-03",
+      "description": "Complaint filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2024-01-10",
+      "description": "Summons issued",
+      "document_number": "2"
+    }
+  ]
+}

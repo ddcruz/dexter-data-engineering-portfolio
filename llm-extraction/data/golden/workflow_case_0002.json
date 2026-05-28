@@ -1,0 +1,34 @@
+{
+  "court": "N.Y. Supreme Court",
+  "case_number": "4:23-cv-00002",
+  "case_title": "Alex Miller v. Wayne Corp",
+  "filing_date": "2021-07-11",
+  "status": "Stayed",
+  "parties": [
+    {
+      "name": "Alex Miller",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Wayne Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2021-07-11",
+      "description": "Complaint filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2021-07-20",
+      "description": "Summons issued",
+      "document_number": "2"
+    },
+    {
+      "date": "2021-08-04",
+      "description": "Motion hearing held",
+      "document_number": "3"
+    }
+  ]
+}

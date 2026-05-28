@@ -1,0 +1,39 @@
+{
+  "court": "S.D.N.Y.",
+  "case_number": "2:24-cv-00024",
+  "case_title": "Alex Nguyen v. Globex Corp",
+  "filing_date": "2022-05-04",
+  "status": "Closed",
+  "parties": [
+    {
+      "name": "Alex Nguyen",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Globex Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2022-05-04",
+      "description": "Answer filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2022-05-12",
+      "description": "Answer filed",
+      "document_number": "2"
+    },
+    {
+      "date": "2022-06-03",
+      "description": "Complaint filed",
+      "document_number": "3"
+    },
+    {
+      "date": "2022-05-07",
+      "description": "Scheduling order entered",
+      "document_number": "4"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "court": "S.D.N.Y.",
+  "case_number": "6:26-cv-00029",
+  "case_title": "Alex Doe v. Initech Corp",
+  "filing_date": "2023-05-31",
+  "status": "Pending Settlement",
+  "parties": [
+    {
+      "name": "Alex Doe",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Initech Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2023-05-31",
+      "description": "Complaint filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2023-06-15",
+      "description": "Answer filed",
+      "document_number": "2"
+    },
+    {
+      "date": "2023-06-08",
+      "description": "Summons issued",
+      "document_number": "3"
+    }
+  ]
+}

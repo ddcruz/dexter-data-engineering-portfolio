@@ -1,0 +1,44 @@
+{
+  "court": "N.Y. Supreme Court",
+  "case_number": "7:22-cv-00008",
+  "case_title": "Alex Nguyen v. Hooli Corp",
+  "filing_date": "2022-03-12",
+  "status": "Closed",
+  "parties": [
+    {
+      "name": "Alex Nguyen",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Hooli Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2022-03-12",
+      "description": "Answer filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2022-03-15",
+      "description": "Summons issued",
+      "document_number": "2"
+    },
+    {
+      "date": "2022-04-05",
+      "description": "Motion hearing held",
+      "document_number": "3"
+    },
+    {
+      "date": "2022-04-08",
+      "description": "Answer filed",
+      "document_number": "4"
+    },
+    {
+      "date": "2022-04-29",
+      "description": "Motion hearing held",
+      "document_number": "5"
+    }
+  ]
+}

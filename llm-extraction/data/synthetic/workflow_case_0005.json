@@ -1,0 +1,34 @@
+{
+  "court": "S.D.N.Y.",
+  "case_number": "7:22-cv-00005",
+  "case_title": "Alex Doe v. Acme Corp",
+  "filing_date": "2024-03-28",
+  "status": "Pending Settlement",
+  "parties": [
+    {
+      "name": "Alex Doe",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Acme Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2024-03-28",
+      "description": "Summons issued",
+      "document_number": "1"
+    },
+    {
+      "date": "2024-04-10",
+      "description": "Answer filed",
+      "document_number": "2"
+    },
+    {
+      "date": "2024-04-01",
+      "description": "Summons issued",
+      "document_number": "3"
+    }
+  ]
+}

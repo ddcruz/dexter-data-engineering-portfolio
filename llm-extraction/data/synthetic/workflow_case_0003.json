@@ -1,0 +1,29 @@
+{
+  "court": "N.D. Cal.",
+  "case_number": "2:20-cv-00003",
+  "case_title": "Alex Miller v. Hooli Corp",
+  "filing_date": "2025-07-16",
+  "status": "Pending Settlement",
+  "parties": [
+    {
+      "name": "Alex Miller",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Hooli Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2025-07-16",
+      "description": "Answer filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2025-07-19",
+      "description": "Summons issued",
+      "document_number": "2"
+    }
+  ]
+}

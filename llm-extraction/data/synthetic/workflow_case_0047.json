@@ -1,0 +1,29 @@
+{
+  "court": "S.D.N.Y.",
+  "case_number": "4:21-cv-00047",
+  "case_title": "Alex Patel v. Globex Corp",
+  "filing_date": "2025-03-15",
+  "status": "Open",
+  "parties": [
+    {
+      "name": "Alex Patel",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Globex Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2025-03-15",
+      "description": "Complaint filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2025-03-28",
+      "description": "Complaint filed",
+      "document_number": "2"
+    }
+  ]
+}

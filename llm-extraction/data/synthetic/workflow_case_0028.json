@@ -1,0 +1,39 @@
+{
+  "court": "S.D.N.Y.",
+  "case_number": "6:24-cv-00028",
+  "case_title": "Alex Miller v. Hooli Corp",
+  "filing_date": "2024-07-28",
+  "status": "Closed",
+  "parties": [
+    {
+      "name": "Alex Miller",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Hooli Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2024-07-28",
+      "description": "Scheduling order entered",
+      "document_number": "1"
+    },
+    {
+      "date": "2024-08-06",
+      "description": "Complaint filed",
+      "document_number": "2"
+    },
+    {
+      "date": "2024-08-01",
+      "description": "Complaint filed",
+      "document_number": "3"
+    },
+    {
+      "date": "2024-09-11",
+      "description": "Summons issued",
+      "document_number": "4"
+    }
+  ]
+}

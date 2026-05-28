@@ -1,0 +1,124 @@
+{
+  "timestamp_utc": "2026-05-28T13:27:56.807188Z",
+  "evaluated_files": 2,
+  "failure_count": 25,
+  "failures": [
+    {
+      "file": "workflow_case_0001.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0002.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0003.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0004.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0005.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0006.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0007.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0008.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0009.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0010.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0011.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0012.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0013.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0014.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0015.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0016.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0017.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0018.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0019.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0020.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0021.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0022.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0023.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0024.json",
+      "reason": "missing_prediction"
+    },
+    {
+      "file": "workflow_case_0025.json",
+      "reason": "missing_prediction"
+    }
+  ],
+  "metrics": {
+    "scalars": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "parties": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "events": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  }
+}

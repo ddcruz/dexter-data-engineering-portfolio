@@ -1,0 +1,29 @@
+{
+  "court": "S.D.N.Y.",
+  "case_number": "9:26-cv-00034",
+  "case_title": "Alex Nguyen v. Wayne Corp",
+  "filing_date": "2023-06-13",
+  "status": "Closed",
+  "parties": [
+    {
+      "name": "Alex Nguyen",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Wayne Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2023-06-13",
+      "description": "Answer filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2023-06-14",
+      "description": "Scheduling order entered",
+      "document_number": "2"
+    }
+  ]
+}

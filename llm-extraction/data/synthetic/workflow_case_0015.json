@@ -1,0 +1,44 @@
+{
+  "court": "S.D.N.Y.",
+  "case_number": "1:21-cv-00015",
+  "case_title": "Alex Doe v. Globex Corp",
+  "filing_date": "2023-06-17",
+  "status": "Open",
+  "parties": [
+    {
+      "name": "Alex Doe",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Globex Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2023-06-17",
+      "description": "Complaint filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2023-06-23",
+      "description": "Complaint filed",
+      "document_number": "2"
+    },
+    {
+      "date": "2023-07-07",
+      "description": "Motion hearing held",
+      "document_number": "3"
+    },
+    {
+      "date": "2023-06-29",
+      "description": "Motion hearing held",
+      "document_number": "4"
+    },
+    {
+      "date": "2023-07-03",
+      "description": "Complaint filed",
+      "document_number": "5"
+    }
+  ]
+}

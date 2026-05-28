@@ -1,0 +1,44 @@
+{
+  "court": "N.D. Cal.",
+  "case_number": "8:20-cv-00041",
+  "case_title": "Alex Miller v. Hooli Corp",
+  "filing_date": "2025-08-29",
+  "status": "Stayed",
+  "parties": [
+    {
+      "name": "Alex Miller",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Hooli Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2025-08-29",
+      "description": "Answer filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2025-09-11",
+      "description": "Summons issued",
+      "document_number": "2"
+    },
+    {
+      "date": "2025-09-26",
+      "description": "Answer filed",
+      "document_number": "3"
+    },
+    {
+      "date": "2025-10-07",
+      "description": "Motion hearing held",
+      "document_number": "4"
+    },
+    {
+      "date": "2025-09-30",
+      "description": "Summons issued",
+      "document_number": "5"
+    }
+  ]
+}

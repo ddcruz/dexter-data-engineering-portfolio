@@ -1,0 +1,7 @@
+pydantic>=2.0
+python-dotenv>=1.0
+pypdf2>=3.0
+tiktoken>=0.7.0  # optional, for token-aware chunking
+requests>=2.31
+pytest>=8.0
+beautifulsoup4>=4.12

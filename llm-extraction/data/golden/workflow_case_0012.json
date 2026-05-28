@@ -1,0 +1,29 @@
+{
+  "court": "N.D. Cal.",
+  "case_number": "4:20-cv-00012",
+  "case_title": "Alex Garcia v. Initech Corp",
+  "filing_date": "2024-01-10",
+  "status": "Closed",
+  "parties": [
+    {
+      "name": "Alex Garcia",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Initech Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2024-01-10",
+      "description": "Complaint filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2024-01-12",
+      "description": "Answer filed",
+      "document_number": "2"
+    }
+  ]
+}

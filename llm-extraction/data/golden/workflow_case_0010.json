@@ -1,0 +1,29 @@
+{
+  "court": "N.Y. Supreme Court",
+  "case_number": "3:23-cv-00010",
+  "case_title": "Alex Garcia v. Initech Corp",
+  "filing_date": "2024-10-25",
+  "status": "Open",
+  "parties": [
+    {
+      "name": "Alex Garcia",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Initech Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2024-10-25",
+      "description": "Answer filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2024-10-27",
+      "description": "Answer filed",
+      "document_number": "2"
+    }
+  ]
+}

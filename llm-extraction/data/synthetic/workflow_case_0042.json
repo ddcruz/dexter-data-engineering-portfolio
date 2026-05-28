@@ -1,0 +1,39 @@
+{
+  "court": "E.D.N.Y.",
+  "case_number": "2:23-cv-00042",
+  "case_title": "Alex Patel v. Initech Corp",
+  "filing_date": "2022-04-26",
+  "status": "Pending Settlement",
+  "parties": [
+    {
+      "name": "Alex Patel",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Initech Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2022-04-26",
+      "description": "Motion hearing held",
+      "document_number": "1"
+    },
+    {
+      "date": "2022-04-28",
+      "description": "Summons issued",
+      "document_number": "2"
+    },
+    {
+      "date": "2022-05-02",
+      "description": "Summons issued",
+      "document_number": "3"
+    },
+    {
+      "date": "2022-05-17",
+      "description": "Summons issued",
+      "document_number": "4"
+    }
+  ]
+}

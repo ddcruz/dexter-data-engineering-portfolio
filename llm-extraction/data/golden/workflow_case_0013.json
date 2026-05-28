@@ -1,0 +1,29 @@
+{
+  "court": "E.D.N.Y.",
+  "case_number": "3:25-cv-00013",
+  "case_title": "Alex Doe v. Hooli Corp",
+  "filing_date": "2025-12-04",
+  "status": "Pending Settlement",
+  "parties": [
+    {
+      "name": "Alex Doe",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Hooli Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2025-12-04",
+      "description": "Complaint filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2025-12-17",
+      "description": "Motion hearing held",
+      "document_number": "2"
+    }
+  ]
+}

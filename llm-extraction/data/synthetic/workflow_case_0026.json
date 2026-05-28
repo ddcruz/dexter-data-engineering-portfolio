@@ -1,0 +1,29 @@
+{
+  "court": "E.D.N.Y.",
+  "case_number": "5:22-cv-00026",
+  "case_title": "Alex Miller v. Initech Corp",
+  "filing_date": "2024-09-20",
+  "status": "Closed",
+  "parties": [
+    {
+      "name": "Alex Miller",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Initech Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2024-09-20",
+      "description": "Complaint filed",
+      "document_number": "1"
+    },
+    {
+      "date": "2024-10-02",
+      "description": "Motion hearing held",
+      "document_number": "2"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "court": "N.Y. Supreme Court",
+  "case_number": "4:21-cv-00039",
+  "case_title": "Alex Nguyen v. Hooli Corp",
+  "filing_date": "2025-12-20",
+  "status": "Pending Settlement",
+  "parties": [
+    {
+      "name": "Alex Nguyen",
+      "role": "Plaintiff"
+    },
+    {
+      "name": "Hooli Corp",
+      "role": "Defendant"
+    }
+  ],
+  "events": [
+    {
+      "date": "2025-12-20",
+      "description": "Summons issued",
+      "document_number": "1"
+    },
+    {
+      "date": "2025-12-23",
+      "description": "Complaint filed",
+      "document_number": "2"
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Complaint filed",
+      "document_number": "3"
+    }
+  ]
+}
